@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>おみくじサイト</title>
+    <link rel="stylesheet" href="omikuji.css">
+</head>
+<body>
+    <h1>おみくじ1回１，０００円</h1>
+    <h2>乱数：<span id="randomNumber"></span></h2>
+    <table border="1">
+        <tr>
+            <th class="oneretsu"><button onclick="omikuji()" class="bwidth">おみくじを引く</button></th>
+            <th colspan="2" class="tworetsu">
+                <form>
+                    <input type="submit" value="結果送信" class="bwidth">
+                </form>
+            </th>
+        </tr>
+        <tr>
+            <td rowspan="7" class="images"><img src="" alt="" id="image"></td>
+            <td class="oneretsu">１等</td>
+            <td class="tworetsu">大吉：１００，０００円</td>
+        </tr>
+        <tr>
+            <td class="oneretsu">２等</td>
+            <td class="tworetsu">吉：１０，０００円</td>
+        </tr>
+        <tr>
+            <td class="oneretsu">３等</td>
+            <td class="tworetsu">中吉：２，０００円</td>
+        </tr>
+        <tr>
+            <td class="oneretsu">４等</td>
+            <td class="tworetsu">小吉：１，０００円</td>
+        </tr>
+        <tr>
+            <td class="oneretsu">５等</td>
+            <td class="tworetsu">末吉：５００円</td>
+        </tr>
+        <tr>
+            <td class="oneretsu">６等</td>
+            <td class="tworetsu">凶：はずれ！</td>
+        </tr>
+        <tr>
+            <td class="oneretsu">７等</td>
+            <td class="tworetsu">大凶：お祓い</td>
+        </tr>
+    </table>
+    <h2><strong>※お祓いは１０，０００円徴収いたします。</strong></h2>
+    <script src="omikuji.js"></script>
+</body>
+</html>
